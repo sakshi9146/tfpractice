@@ -46,7 +46,7 @@ resource "aws_security_group" "ws" {
 
 
 data "aws_security_group" "datasg" {
-        name = "launch-wizard-6"
+        name = "default"
 
 }
 
